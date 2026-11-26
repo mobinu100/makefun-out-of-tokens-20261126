@@ -1,0 +1,9 @@
+{
+  "name": "makefun-out-of-tokens-20261126",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "description": "make.fun entry: one-line error message an AI agent shows when it runs out of tokens mid-sentence.",
+  "license": "MIT",
+  "main": "main.ts"
+}
